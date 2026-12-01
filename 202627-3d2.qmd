@@ -32,7 +32,7 @@ include-after-body:
  `5. 11. 2026`| [Hodnocení čtvrtletí](#) (20)
 `10. 11. 2026`| [soutěž iBobr](https://ibobr.cz) (21,22)
 `24. 11. 2026`| [Django - hello](web_django/01hello.qmd) a [+ str](web_django/02apps.qmd) (23,24)
- `1. 12. 2026`| [Test](web_django/04-4test.qmd)[Django - NewYear](web_django/04newyear.qmd) (25,26)
+ `1. 12. 2026`| [Test](web_django/04-4test.qmd) [Django - NewYear](web_django/04newyear.qmd) (25,26)
               | [plynutí času]{style="color:gray"}
  `5. 3. 2026` | [Tasks](web_django/05tasks.qmd) (44,45/45,46)
 `12. 3. 2026` | [Wiki](web_django/06projekt1.qmd) (46,47/47,48)
