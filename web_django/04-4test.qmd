@@ -1,0 +1,9 @@
+---
+title: "Opakování"
+---
+
+## Otázky:
+
+- Co je to Django?
+- Jaký je rozdíl mezi projektem a aplikací?
+- K čemu slouží soubor urls.py?
