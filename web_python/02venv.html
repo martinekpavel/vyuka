@@ -528,8 +528,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Na této stránce</h2>
+   
+  <ul>
+  <li><a href="#tvorba-virtuálního-prostředí-ve-vs-code" id="toc-tvorba-virtuálního-prostředí-ve-vs-code" class="nav-link active" data-scroll-target="#tvorba-virtuálního-prostředí-ve-vs-code">Tvorba virtuálního prostředí ve VS Code:</a></li>
+  <li><a href="#tvorba-virtuálního-prostředí-z-příkazového-řádku-cmd-ps-terminal-je-následující" id="toc-tvorba-virtuálního-prostředí-z-příkazového-řádku-cmd-ps-terminal-je-následující" class="nav-link" data-scroll-target="#tvorba-virtuálního-prostředí-z-příkazového-řádku-cmd-ps-terminal-je-následující">Tvorba virtuálního prostředí z příkazového řádku (cmd, ps, terminal, …) je následující:</a></li>
+  <li><a href="#hodí-se-znát" id="toc-hodí-se-znát" class="nav-link" data-scroll-target="#hodí-se-znát">Hodí se znát</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/martinekpavel/vyuka/edit/main/web_python/02venv.qmd" class="toc-action"><i class="bi bi-github"></i>Upravit stránku</a></li><li><a href="https://github.com/martinekpavel/vyuka/blob/main/web_python/02venv.qmd" class="toc-action"><i class="bi empty"></i>Zobrazit zdrojový kód</a></li><li><a href="https://github.com/martinekpavel/vyuka/issues/new" class="toc-action"><i class="bi empty"></i>Nahlásit problém</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -554,20 +562,24 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>Nějaká teorie k virtuálnímu prostředí a jeho využití je na odkazu níže.</p>
-<p><a href="https://naucse.python.cz/lessons/fast-track/install/" target="_blank">Instalace Pythonu a virtuálního prostředí</a></p>
-<p>Tvorba virtuálního prostředí ve VS Code:</p>
+<section id="tvorba-virtuálního-prostředí-ve-vs-code" class="level2">
+<h2 class="anchored" data-anchor-id="tvorba-virtuálního-prostředí-ve-vs-code">Tvorba virtuálního prostředí ve VS Code:</h2>
 <p>Ctrl + Shift + P (paleta příkazů) -&gt; Python: Create Environment -&gt; Vytvořit virtuální prostředí v aktuálním adresáři</p>
 <p>Složka má název <code>.venv</code>. V ní je nainstalován Python a všechny knihovny, které si do něj nainstalujete.</p>
 <p>Virtuální prostředí je třeba aktivovat, aby se používaly knihovny z něj a ne z globální instalace Pythonu.</p>
 <p>Aktivace virtuálního prostředí ve VS Code: Ctrl + Shift + P (paleta příkazů) -&gt; Python: Select Interpreter -&gt; Vybrat virtuální prostředí z aktuální složky (např. <code>.venv</code>).</p>
 <p>Aktivované prostředí poznáte podle toho, že v levém dolním rohu VS Code je název aktivního prostředí (např. <code>.venv</code>) a v příkazovém řádku je před promptem název aktivního prostředí v závorkách (např. <code>(.venv)</code>).</p>
-<p>Tvorba virtuálního prostředí z příkazového řádku (cmd, ps, terminal, …) je následující:</p>
+</section>
+<section id="tvorba-virtuálního-prostředí-z-příkazového-řádku-cmd-ps-terminal-je-následující" class="level2">
+<h2 class="anchored" data-anchor-id="tvorba-virtuálního-prostředí-z-příkazového-řádku-cmd-ps-terminal-je-následující">Tvorba virtuálního prostředí z příkazového řádku (cmd, ps, terminal, …) je následující:</h2>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> venv název_virtuálního_prostředí</span></code></pre></div><button title="Zkopírovat do schránky" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Aktivace virtuálního prostředí z příkazového řádku (cmd, ps, terminal, …) je následující:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">název_virtuálního_prostředí\Scripts\activate</span></span></code></pre></div><button title="Zkopírovat do schránky" class="code-copy-button"><i class="bi"></i></button></div>
 <p>V linuxu a na macOS je aktivace virtuálního prostředí následující:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="bu">source</span> název_virtuálního_prostředí/bin/activate</span></code></pre></div><button title="Zkopírovat do schránky" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="hodí-se-znát" class="level2">
+<h2 class="anchored" data-anchor-id="hodí-se-znát">Hodí se znát</h2>
 <p>Pro seznam knihoven nainstalovaných ve virtuálním prostředí použijte příkaz:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pip</span> list</span></code></pre></div><button title="Zkopírovat do schránky" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Když potřebujete uložit přesný stav prostředí pro kolegu nebo na server, použijte</p>
@@ -592,6 +604,7 @@ Poznámka
 </div>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -1027,7 +1040,7 @@ Poznámka
     </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions"><ul><li><a href="https://github.com/martinekpavel/vyuka/edit/main/web_python/02venv.qmd" class="toc-action"><i class="bi bi-github"></i>Upravit stránku</a></li><li><a href="https://github.com/martinekpavel/vyuka/blob/main/web_python/02venv.qmd" class="toc-action"><i class="bi empty"></i>Zobrazit zdrojový kód</a></li><li><a href="https://github.com/martinekpavel/vyuka/issues/new" class="toc-action"><i class="bi empty"></i>Nahlásit problém</a></li></ul></div></div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/martinekpavel/vyuka/edit/main/web_python/02venv.qmd" class="toc-action"><i class="bi bi-github"></i>Upravit stránku</a></li><li><a href="https://github.com/martinekpavel/vyuka/blob/main/web_python/02venv.qmd" class="toc-action"><i class="bi empty"></i>Zobrazit zdrojový kód</a></li><li><a href="https://github.com/martinekpavel/vyuka/issues/new" class="toc-action"><i class="bi empty"></i>Nahlásit problém</a></li></ul></div></div>
     <div class="nav-footer-right">
 <p>This page is built with <a href="https://quarto.org/">Quarto</a> ❤️</p>
 </div>

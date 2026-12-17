@@ -1690,7 +1690,40 @@
     "href": "web_python/02venv.html",
     "title": "Virtuální prostřetí",
     "section": "",
-    "text": "Nějaká teorie k virtuálnímu prostředí a jeho využití je na odkazu níže.\nInstalace Pythonu a virtuálního prostředí\nTvorba virtuálního prostředí ve VS Code:\nCtrl + Shift + P (paleta příkazů) -&gt; Python: Create Environment -&gt; Vytvořit virtuální prostředí v aktuálním adresáři\nSložka má název .venv. V ní je nainstalován Python a všechny knihovny, které si do něj nainstalujete.\nVirtuální prostředí je třeba aktivovat, aby se používaly knihovny z něj a ne z globální instalace Pythonu.\nAktivace virtuálního prostředí ve VS Code: Ctrl + Shift + P (paleta příkazů) -&gt; Python: Select Interpreter -&gt; Vybrat virtuální prostředí z aktuální složky (např. .venv).\nAktivované prostředí poznáte podle toho, že v levém dolním rohu VS Code je název aktivního prostředí (např. .venv) a v příkazovém řádku je před promptem název aktivního prostředí v závorkách (např. (.venv)).\nTvorba virtuálního prostředí z příkazového řádku (cmd, ps, terminal, …) je následující:\npython -m venv název_virtuálního_prostředí\nAktivace virtuálního prostředí z příkazového řádku (cmd, ps, terminal, …) je následující:\nnázev_virtuálního_prostředí\\Scripts\\activate\nV linuxu a na macOS je aktivace virtuálního prostředí následující:\nsource název_virtuálního_prostředí/bin/activate\nPro seznam knihoven nainstalovaných ve virtuálním prostředí použijte příkaz:\npip list\nKdyž potřebujete uložit přesný stav prostředí pro kolegu nebo na server, použijte\npip freeze &gt; requirements.txt\nNa jiném stroji pak prostředí obnovíte příkazem:\npip install -r requirements.txt\nVirtuální prostředí můžete deaktivovat příkazem:\ndeactivate\n\n\n\n\n\n\nPoznámka\n\n\n\nJedno virtuální prostředí můžete používat pro více projektů, ale doporučuje se pro každý projekt vytvořit nové virtuální prostředí. Důvodem je, že různé projekty mohou vyžadovat různé verze knihoven a tím pádem by mohlo dojít ke konfliktům.\nPokud se tak rozhodnete, vytvořte si složku s virtuálním prostředím mimo složku s projektem a při aktivaci virtuálního prostředí ve VS Code vyberte tuto složku.",
+    "text": "Ctrl + Shift + P (paleta příkazů) -&gt; Python: Create Environment -&gt; Vytvořit virtuální prostředí v aktuálním adresáři\nSložka má název .venv. V ní je nainstalován Python a všechny knihovny, které si do něj nainstalujete.\nVirtuální prostředí je třeba aktivovat, aby se používaly knihovny z něj a ne z globální instalace Pythonu.\nAktivace virtuálního prostředí ve VS Code: Ctrl + Shift + P (paleta příkazů) -&gt; Python: Select Interpreter -&gt; Vybrat virtuální prostředí z aktuální složky (např. .venv).\nAktivované prostředí poznáte podle toho, že v levém dolním rohu VS Code je název aktivního prostředí (např. .venv) a v příkazovém řádku je před promptem název aktivního prostředí v závorkách (např. (.venv)).",
+    "crumbs": [
+      "Python",
+      "Virtuální prostřetí"
+    ]
+  },
+  {
+    "objectID": "web_python/02venv.html#tvorba-virtuálního-prostředí-ve-vs-code",
+    "href": "web_python/02venv.html#tvorba-virtuálního-prostředí-ve-vs-code",
+    "title": "Virtuální prostřetí",
+    "section": "",
+    "text": "Ctrl + Shift + P (paleta příkazů) -&gt; Python: Create Environment -&gt; Vytvořit virtuální prostředí v aktuálním adresáři\nSložka má název .venv. V ní je nainstalován Python a všechny knihovny, které si do něj nainstalujete.\nVirtuální prostředí je třeba aktivovat, aby se používaly knihovny z něj a ne z globální instalace Pythonu.\nAktivace virtuálního prostředí ve VS Code: Ctrl + Shift + P (paleta příkazů) -&gt; Python: Select Interpreter -&gt; Vybrat virtuální prostředí z aktuální složky (např. .venv).\nAktivované prostředí poznáte podle toho, že v levém dolním rohu VS Code je název aktivního prostředí (např. .venv) a v příkazovém řádku je před promptem název aktivního prostředí v závorkách (např. (.venv)).",
+    "crumbs": [
+      "Python",
+      "Virtuální prostřetí"
+    ]
+  },
+  {
+    "objectID": "web_python/02venv.html#tvorba-virtuálního-prostředí-z-příkazového-řádku-cmd-ps-terminal-je-následující",
+    "href": "web_python/02venv.html#tvorba-virtuálního-prostředí-z-příkazového-řádku-cmd-ps-terminal-je-následující",
+    "title": "Virtuální prostřetí",
+    "section": "Tvorba virtuálního prostředí z příkazového řádku (cmd, ps, terminal, …) je následující:",
+    "text": "Tvorba virtuálního prostředí z příkazového řádku (cmd, ps, terminal, …) je následující:\npython -m venv název_virtuálního_prostředí\nAktivace virtuálního prostředí z příkazového řádku (cmd, ps, terminal, …) je následující:\nnázev_virtuálního_prostředí\\Scripts\\activate\nV linuxu a na macOS je aktivace virtuálního prostředí následující:\nsource název_virtuálního_prostředí/bin/activate",
+    "crumbs": [
+      "Python",
+      "Virtuální prostřetí"
+    ]
+  },
+  {
+    "objectID": "web_python/02venv.html#hodí-se-znát",
+    "href": "web_python/02venv.html#hodí-se-znát",
+    "title": "Virtuální prostřetí",
+    "section": "Hodí se znát",
+    "text": "Hodí se znát\nPro seznam knihoven nainstalovaných ve virtuálním prostředí použijte příkaz:\npip list\nKdyž potřebujete uložit přesný stav prostředí pro kolegu nebo na server, použijte\npip freeze &gt; requirements.txt\nNa jiném stroji pak prostředí obnovíte příkazem:\npip install -r requirements.txt\nVirtuální prostředí můžete deaktivovat příkazem:\ndeactivate\n\n\n\n\n\n\nPoznámka\n\n\n\nJedno virtuální prostředí můžete používat pro více projektů, ale doporučuje se pro každý projekt vytvořit nové virtuální prostředí. Důvodem je, že různé projekty mohou vyžadovat různé verze knihoven a tím pádem by mohlo dojít ke konfliktům.\nPokud se tak rozhodnete, vytvořte si složku s virtuálním prostředím mimo složku s projektem a při aktivaci virtuálního prostředí ve VS Code vyberte tuto složku.",
     "crumbs": [
       "Python",
       "Virtuální prostřetí"
