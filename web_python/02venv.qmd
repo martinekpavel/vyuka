@@ -1,0 +1,61 @@
+---
+title: "Virtuální prostřetí"
+---
+
+## Tvorba virtuálního prostředí ve VS Code:
+
+Ctrl + Shift + P (paleta příkazů) -> Python: Create Environment -> Vytvořit virtuální prostředí v aktuálním adresáři
+
+Složka má název `.venv`. V ní je nainstalován Python a všechny knihovny, které si do něj nainstalujete.
+
+Virtuální prostředí je třeba aktivovat, aby se používaly knihovny z něj a ne z globální instalace Pythonu. 
+
+Aktivace virtuálního prostředí ve VS Code:
+Ctrl + Shift + P (paleta příkazů) -> Python: Select Interpreter -> Vybrat virtuální prostředí z aktuální složky (např. `.venv`).
+
+Aktivované prostředí poznáte podle toho, že v levém dolním rohu VS Code je název aktivního prostředí (např. `.venv`) a v příkazovém řádku je před promptem název aktivního prostředí v závorkách (např. `(.venv)`).
+
+## Tvorba virtuálního prostředí z příkazového řádku (cmd, ps, terminal, ...) je následující:
+
+```bash
+python -m venv název_virtuálního_prostředí
+```
+Aktivace virtuálního prostředí z příkazového řádku (cmd, ps, terminal, ...) je následující:
+```bash
+název_virtuálního_prostředí\Scripts\activate
+```
+
+V linuxu a na macOS je aktivace virtuálního prostředí následující:
+```bash
+source název_virtuálního_prostředí/bin/activate
+```
+## Hodí se znát
+
+Pro seznam knihoven nainstalovaných ve virtuálním prostředí použijte příkaz:
+```bash
+pip list
+```
+
+Když potřebujete uložit přesný stav prostředí pro kolegu nebo na server, použijte 
+```bash
+pip freeze > requirements.txt
+```
+Na jiném stroji pak prostředí obnovíte příkazem:
+```bash
+pip install -r requirements.txt
+```
+Virtuální prostředí můžete deaktivovat příkazem:
+```bash
+deactivate
+```
+
+
+::: {.callout-note}
+Jedno virtuální prostředí můžete používat pro více projektů, ale doporučuje se pro každý projekt vytvořit nové virtuální prostředí. Důvodem je, že různé projekty mohou vyžadovat různé verze knihoven a tím pádem by mohlo dojít ke konfliktům.
+
+Pokud se tak rozhodnete, vytvořte si složku s virtuálním prostředím mimo složku s projektem a při aktivaci virtuálního prostředí ve VS Code vyberte tuto složku.
+:::
+
+::: {.callout-warning}
+V případě, že pracujete s repozitářem, je třeba používat soubor .gitignore, aby se složka s virtuálním prostředím nedostala do repozitáře. V souboru .gitignore by měla být uvedena složka s virtuálním prostředím (např. `.venv`). Případně lze použít standardní soubor .gitignore pro Python, který je dostupný na GitHubu: <https://github.com/github/gitignore/blob/main/Python.gitignore>.
+:::

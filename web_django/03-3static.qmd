@@ -1,0 +1,36 @@
+---
+title: "Statické soubory (CSS, JS, obrázky)"
+---
+
+Vytvořím složku `static` v aplikaci.
+Ve složce static vytvořím složku s názvem aplikace např. `hello`.
+
+Vytvořím soubor `styles.css`.
+
+Obsah souboru `styles.css`:
+
+```css
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-top: 50px;
+    font-size: 50px;
+}
+```
+
+Do šablony musíme doplnit nejlépe na první řádek: `{% load static %}`
+
+a na správné místo (v hlavičce) vložit odkaz na soubor CSS:
+
+```html
+<link rel="stylesheet" type="text/css" href="{% static 'hello/styles.css' %}">
+```
+analogicky můžeme vložit i odkaz na JS soubor a obrázky.
+
+Pro obrázky se někdy používá složka `media`, ale to je již pokročilejší téma.

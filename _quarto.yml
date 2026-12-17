@@ -83,6 +83,7 @@ website:
       contents:
         - web_python/index.qmd
         - web_python/01install.qmd
+        - web_python/02venv.qmd
         - web_python/pl03.qmd
         - web_python/pl04.qmd
         - web_python/pl05.qmd
@@ -109,10 +110,12 @@ website:
           # background: light
       contents:
         - web_django/index.qmd
+        - web_python/02venv.qmd
         - web_django/01hello.qmd
         - web_django/02apps.qmd
         - web_django/03template.qmd
         - web_django/04newyear.qmd
+        - web_django/03-3static.qmd
         - web_django/05tasks.qmd
         - web_django/06projekt1.qmd
         - web_django/07sql.qmd
