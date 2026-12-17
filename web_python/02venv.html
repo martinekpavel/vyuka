@@ -558,11 +558,24 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><a href="https://naucse.python.cz/lessons/fast-track/install/" target="_blank">Instalace Pythonu a virtuálního prostředí</a></p>
 <p>Tvorba virtuálního prostředí ve VS Code:</p>
 <p>Ctrl + Shift + P (paleta příkazů) -&gt; Python: Create Environment -&gt; Vytvořit virtuální prostředí v aktuálním adresáři</p>
-<p>Složka má název <code>.venv</code> a je skrytá. V ní je nainstalován Python a všechny knihovny, které si do něj nainstalujete.</p>
+<p>Složka má název <code>.venv</code>. V ní je nainstalován Python a všechny knihovny, které si do něj nainstalujete.</p>
 <p>Virtuální prostředí je třeba aktivovat, aby se používaly knihovny z něj a ne z globální instalace Pythonu.</p>
 <p>Aktivace virtuálního prostředí ve VS Code: Ctrl + Shift + P (paleta příkazů) -&gt; Python: Select Interpreter -&gt; Vybrat virtuální prostředí z aktuální složky (např. <code>.venv</code>).</p>
+<p>Aktivované prostředí poznáte podle toho, že v levém dolním rohu VS Code je název aktivního prostředí (např. <code>.venv</code>) a v příkazovém řádku je před promptem název aktivního prostředí v závorkách (např. <code>(.venv)</code>).</p>
 <p>Tvorba virtuálního prostředí z příkazového řádku (cmd, ps, terminal, …) je následující:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> venv název_virtuálního_prostředí</span></code></pre></div><button title="Zkopírovat do schránky" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Aktivace virtuálního prostředí z příkazového řádku (cmd, ps, terminal, …) je následující:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">název_virtuálního_prostředí\Scripts\activate</span></span></code></pre></div><button title="Zkopírovat do schránky" class="code-copy-button"><i class="bi"></i></button></div>
+<p>V linuxu a na macOS je aktivace virtuálního prostředí následující:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="bu">source</span> název_virtuálního_prostředí/bin/activate</span></code></pre></div><button title="Zkopírovat do schránky" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Pro seznam knihoven nainstalovaných ve virtuálním prostředí použijte příkaz:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pip</span> list</span></code></pre></div><button title="Zkopírovat do schránky" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Když potřebujete uložit přesný stav prostředí pro kolegu nebo na server, použijte</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pip</span> freeze <span class="op">&gt;</span> requirements.txt</span></code></pre></div><button title="Zkopírovat do schránky" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Na jiném stroji pak prostředí obnovíte příkazem:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pip</span> install <span class="at">-r</span> requirements.txt</span></code></pre></div><button title="Zkopírovat do schránky" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Virtuální prostředí můžete deaktivovat příkazem:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="ex">deactivate</span></span></code></pre></div><button title="Zkopírovat do schránky" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
